@@ -11,7 +11,7 @@ public class L2023111618_12_Test {
     @Test
     public void testSimpleCases() {
         Solution12 s = new Solution12();
-        assertEquals("简单相乘", "7", s.multiply("2", "3"));
+        assertEquals("简单相乘", "6", s.multiply("2", "3"));
         assertEquals("一般相乘", "56088", s.multiply("123", "456"));
     }
 
